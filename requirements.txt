@@ -1,0 +1,17 @@
+# HF Spaces'te CUDA paketleri indirilmesin diye CPU-only torch kullanıyoruz
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+transformers>=4.30.0
+torch==2.2.2+cpu
+sentence-transformers>=2.2.0
+faiss-cpu>=1.7.4
+gradio>=4.0.0
+datasets>=2.12.0
+accelerate>=0.20.0
+peft>=0.4.0
+# Torch 2.2.x, NumPy 2.x ile bazen "Numpy is not available" hatası verebiliyor.
+# Bu yüzden NumPy'yi 1.x'e sabitliyoruz.
+numpy==1.26.4
+typing_extensions>=4.8.0
+pydantic>=2.0.0
+
